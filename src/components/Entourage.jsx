@@ -318,11 +318,19 @@ export function Entourage() {
 
             <Divider />
 
-            {/* 8. Ring & Coin Bearers — same row. */}
-            <PairRow
-              left={<RoleHeading {...entourage.bearers.members[0]} />}
-              right={<RoleHeading {...entourage.bearers.members[1]} />}
-            />
+            {/* 8. Bearers — Banner then Bible, stacked & centered; then Ring &
+                Coin as a same row. */}
+            <div className="space-y-8">
+              <RoleHeading {...entourage.bearers.members[0]} />
+              <RoleHeading {...entourage.bearers.members[1]} />
+            </div>
+
+            <div className="mt-8">
+              <PairRow
+                left={<RoleHeading {...entourage.bearers.members[2]} />}
+                right={<RoleHeading {...entourage.bearers.members[3]} />}
+              />
+            </div>
 
             <Divider />
 

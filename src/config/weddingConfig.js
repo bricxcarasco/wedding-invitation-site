@@ -161,7 +161,7 @@ const weddingConfig = {
    *   - `weddingParty`      → groomsmen / bridesmaids, two columns of names.
    *   - `candleVeilSponsors`→ candle / veil, two side-by-side name lists.
    *   - `cordSponsors`      → one list of names.
-   *   - `bearers`           → ring / coin, two { role, name } rows.
+   *   - `bearers`           → bible / banner / ring / coin { role, name } rows.
    *   - `flowerGirls`       → one list of names.
    *
    * Every value below is a placeholder in `[...]` form on purpose; replace the
@@ -228,12 +228,12 @@ const weddingConfig = {
         title: 'Groomsmen',
         names: [
           'Julius Ablis',
+          'Naif Quismundo',
+          'John Veyle Manalo',
           'Joemarc Ablis',
           'Zenrick Babaan',
           'Fritz Bautista',
-          'John Veyle Manalo',
           'Mark Nino Ignacio',
-          'Naif Quismundo',
           'John Doe',
           'John Doe',
         ],
@@ -241,13 +241,13 @@ const weddingConfig = {
       bridesmaids: {
         title: 'Bridesmaids',
         names: [
+          'Renalyn Ual',
+          'Rizzi Elan Ruiz',
+          'Sheena Carrillo',
           'Katrina Jean Angeles',
           'Jeline Anne Cabrega',
-          'Renalyn Cambel',
           'Jhannelle Carasco',
-          'Sheena Carillo',
           'Jerry Mae Hular',
-          'Rizzi Elan Ruiz',
           'Kathleen Joyce Salgado',
           'Ann Jeniel Yusores',
         ],
@@ -256,26 +256,28 @@ const weddingConfig = {
     candleVeilSponsors: {
       candle: {
         title: 'Candle Sponsors',
-        names: ['[Candle Sponsor 1]', '[Candle Sponsor 2]'],
+        names: ['Naif Quismundo', 'Rizzi Elan Ruiz'],
       },
       veil: {
         title: 'Veil Sponsors',
-        names: ['[Veil Sponsor 1]', '[Veil Sponsor 2]'],
+        names: ['Julius Ablis', 'Renalyn Ual'],
       },
     },
     cordSponsors: {
       title: 'Cord Sponsors',
-      names: ['[Cord Sponsor 1]', '[Cord Sponsor 2]'],
+      names: ['John Veyle Manalo', 'Sheena Carrillo'],
     },
     bearers: {
       members: [
-        { role: 'Ring Bearer', name: '[Ring Bearer Name]' },
-        { role: 'Coin Bearer', name: '[Coin Bearer Name]' },
+        { role: 'Banner Bearer', name: 'Marien Kier Carasco' },
+        { role: 'Bible Bearer', name: 'Enzo Kiel Bundalian' },
+        { role: 'Ring Bearer', name: 'Gabriel Almontero' },
+        { role: 'Coin Bearer', name: 'Max Illano' },
       ],
     },
     flowerGirls: {
       title: 'Flower Girls',
-      names: ['[Flower Girl 1]', '[Flower Girl 2]'],
+      names: ['Tifanny Carasco', 'Kysha Rei Carasco', 'Herminey Mhela Almontero'],
     },
   },
 
