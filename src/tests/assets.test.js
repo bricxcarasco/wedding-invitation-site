@@ -39,6 +39,8 @@ const DRESS_CODE_IMAGE = join(IMAGES_DIR, 'dress-codes.png')
 // placeholder, so it lives in `src/assets/images/` and is a sanctioned
 // exception to the "images live in the gallery folder" rule below.
 const WEDDING_LOGO = join(IMAGES_DIR, 'wedding-logo.png')
+// The watercolour artwork behind the envelope gate.
+const ENVELOPE_BG = join(IMAGES_DIR, 'envelope-bg.png')
 
 // Requirement 12.2. Binary KB, the stricter of the two readings.
 const MAX_IMAGE_BYTES = 300 * 1024
@@ -186,6 +188,7 @@ describe('image placement under src/assets/', () => {
       .filter((file) => file !== HERO_BACKGROUND)
       .filter((file) => file !== DRESS_CODE_IMAGE)
       .filter((file) => file !== WEDDING_LOGO)
+      .filter((file) => file !== ENVELOPE_BG)
       .map((file) => relative(ASSETS_DIR, file))
 
     expect(

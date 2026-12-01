@@ -38,6 +38,7 @@
 import { useMotion } from '../motion/context.js'
 
 import logo from '../assets/images/wedding-logo.png'
+import envelopeBg from '../assets/images/envelope-bg.png'
 
 import './InvitationEnvelope.css'
 
@@ -202,6 +203,18 @@ export default function InvitationEnvelope({ phase = 'closed', onOpen }) {
           animated without repainting the gradients underneath it. */}
       <div className="gate__ground absolute inset-0" aria-hidden="true" />
       <div className="gate__vignette absolute inset-0" aria-hidden="true" />
+
+      {/* The watercolour artwork, layered in front of the envelope at 25% opacity. Centred on both axes and
+          sized by viewport height (capped by width) so it fills the same tall
+          oval the envelope and button sit in, on phones and desktops alike.
+          Decorative and click-through. */}
+      <img
+        className="gate__art"
+        src={envelopeBg}
+        alt=""
+        aria-hidden="true"
+        draggable="false"
+      />
 
       {/* Decorative botanical frame — a responsive double-line border in Sage
           (rgb(85,112,95) === var(--color-sage)) with botanical accents at two

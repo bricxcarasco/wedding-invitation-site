@@ -70,6 +70,46 @@
     color-mix(in srgb, var(--color-sage) 12%, transparent);
 }
 
+/* The watercolour artwork behind the envelope: dead centre on both axes, sized
+   by viewport height and capped by viewport width so it never overflows a
+   narrow phone. `object-fit: contain` keeps its portrait proportions. Sits
+   above everything else in the gate, including the envelope and button. */
+.gate__art {
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-start: 50%;
+  block-size: min(92dvh, 125vw);
+  inline-size: auto;
+  max-inline-size: 100vw;
+  object-fit: contain;
+  transform: translate(-50%, -50%);
+  /* In front of the envelope and button (z-10), at 25% opacity, as the couple
+     requested. Click-through, so a tap still opens the envelope. */
+  z-index: 20;
+  opacity: 0.25;
+  /* `multiply` lets the envelope and button keep their own colours where the
+     artwork is white or light, instead of being washed out by the overlay.
+     Only this image carries the opacity. */
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Phones: a larger image so the couple's faces sit above the envelope's top
+   edge instead of behind the flap. It may run past the screen's sides; the
+   gate clips it (overflow hidden), and those edges are only watercolour. */
+@media (max-width: 639px) {
+  .gate__art {
+    block-size: min(92dvh, 170vw);
+    max-inline-size: none;
+  }
+}
+
+.gate--opening .gate__art {
+  opacity: 0;
+  transition: opacity 560ms ease-in 2850ms;
+}
+
 /* The bloom of light the envelope dissolves into. Invisible until the opening
    sequence flares it, which also carries the reduced-motion cross-fade: the
    global block collapses its duration to nil, so `reduce` gets an instant wash
