@@ -72,10 +72,16 @@ function RoleName({ role, name }) {
  * the small caption `RoleName` uses for the parents' role lines.
  */
 function RoleHeading({ role, name }) {
+  // `name` may be a single string or an array (a pair), one name per line.
+  const lines = Array.isArray(name) ? name : [name]
   return (
     <div className="text-center">
       <GroupTitle>{role}</GroupTitle>
-      <p className="mt-4 text-lg text-sage-deep">{name}</p>
+      <div className="mt-4 text-lg text-sage-deep">
+        {lines.map((line) => (
+          <p key={line}>{line}</p>
+        ))}
+      </div>
     </div>
   )
 }
