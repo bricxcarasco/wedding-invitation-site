@@ -46,7 +46,7 @@ export function Footer() {
           as the sentiment line above. Value read from Wedding_Config so it is
           never restated here (14.6). */}
       <p className="mt-3 text-lg italic text-sage md:text-xl">{hashtagAlt}</p>
-      <p className="mt-6 font-display text-3xl text-sage-deep md:text-4xl">
+      <p className="mt-6 font-couple text-2xl text-sage-deep md:text-3xl">
         {displayNames}
       </p>
       <p className="mt-2 text-sm tracking-wide text-sage-deep/70">{displayDate}</p>

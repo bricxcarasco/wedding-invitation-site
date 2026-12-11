@@ -49,6 +49,8 @@
      should NOT use the Parisienne script: the hero date plate and the envelope
      "Tap to Open" caption. Applied via the `font-display-serif` utility Tailwind
      generates from this token. */
+  --font-couple: "Amsterdam One", "Parisienne", "Cormorant Garamond", Georgia,
+    cursive, serif;
   --font-display-serif: "Cormorant Garamond", Didot, "Playfair Display", Georgia,
     "Times New Roman", serif;
   --font-body: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
@@ -86,6 +88,20 @@
   src:
     url("/fonts/parisienne-v14-latin-400.woff2") format("woff2"),
     url("/fonts/parisienne-v14-latin-400.ttf") format("truetype");
+}
+
+/* Couple-name face — "Amsterdam One", used ONLY for the couple names (hero,
+   footer, gallery button) via the `font-couple` utility. Self-hosted from
+   `public/fonts/`; until the files exist the stack falls back to Parisienne. */
+@font-face {
+  font-family: "Amsterdam One";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src:
+    url("/fonts/amsterdam-one.woff2") format("woff2"),
+    url("/fonts/amsterdam-one.ttf") format("truetype"),
+    url("/fonts/amsterdam-one.otf") format("opentype");
 }
 
 /* ==========================================================================

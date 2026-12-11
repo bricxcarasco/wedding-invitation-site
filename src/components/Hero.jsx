@@ -70,7 +70,7 @@ export function Hero() {
           type in the hero (2.1, 2.2). */}
       <Reveal delay={2}>
         <h1
-          className="name-shimmer font-display text-6xl font-medium leading-tight tracking-tight text-sage-deep sm:text-7xl md:text-8xl"
+          className="name-shimmer my-6 font-couple text-5xl font-medium leading-tight tracking-tight text-sage-deep sm:text-6xl md:text-7xl"
           data-text={couple.displayNames}
         >
           {couple.displayNames}
