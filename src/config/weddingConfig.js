@@ -235,7 +235,7 @@ const weddingConfig = {
     },
     honorAttendants: {
       members: [
-        { role: 'Best Man', name: 'Jirjecx Carasco' },
+        { role: 'Best Man', name: 'Jerjecx Carasco' },
         { role: 'Maid of Honor', name: 'Jaycel Madellin Soriano' },
       ],
     },
